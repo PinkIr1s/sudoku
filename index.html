@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #sudoku {
+        width: 500px;
+        aspect-ratio: 1;
+        border: 2px solid black;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .bigBox {
+        display: grid;
+        border: 1px solid black;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .littleBox {
+        width: 53.8px;
+        border: 1px solid black;
+        aspect-ratio: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 200%;
+    }
+
+    .selected {
+        background-color: aqua;
+    }
+</style>
+</head>
+<body>
+    <div id="sudoku"></div>
+    <button onclick="solve()">Solve</button>
+</body>
+<script src="script.js" onload="setup()"></script>
+</html>
